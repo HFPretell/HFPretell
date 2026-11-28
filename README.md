@@ -29,11 +29,11 @@ Mi formación en negocios y tecnología complementa mi enfoque en ingeniería de
 🔐 Intereses
 
 - Análisis de procesos organizacionales, necesidades del negocio y levantamiento de requerimientos..
-- Seguridad de aplicaciones web y desarrollo seguro desde el diseño (Security by Design.
+- Seguridad de aplicaciones web y desarrollo seguro desde el diseño (Security by Design).
 - Análisis de vulnerabilidades, pentesting y pensamiento ofensivo.
 - Desarrollo de APIs seguras, arquitectura backend y principios SOLID.
 - Calidad de software, evaluación de riesgos y protección de productos tecnológicos.
-- Derecho informático/penal, protección de datos, propiedad intelectual y aspectos legales y regulatorios asociados.
+- Derecho informático/penal, informática forense, protección de datos, propiedad intelectual y aspectos legales y regulatorios asociados.
 - Linux y Machine Learning (ML).
 
 
