@@ -4,9 +4,9 @@ Backend Developer| Pentesting
 
 *«Ninguna inteligencia artificial es omnisciente, ningún código es invulnerable y ninguna arquitectura puede anticipar todos los caminos del ingenio humano».*
 
-Mi interés por la tecnología no comenzó únicamente con el código, sino con la curiosidad por comprender cómo funcionan las organizaciones, la sociedad y el factor humano, especialmente cómo interactúan con los sistemas tecnológicos, qué riesgos enfrentan y qué vulnerabilidades pueden surgir de esa interacción.
+Mi interés por la tecnología nace de la curiosidad por comprender las organizaciones, la sociedad y el factor humano, así como los riesgos y vulnerabilidades asociados a los sistemas tecnológicos.
 
-Mi formación en negocios y tecnología complementa mi interés por la ingeniería de software, permitiéndome abordar los sistemas desde una perspectiva que considera tanto las necesidades del negocio como los riesgos asociados a su desarrollo e implementación. Actualmente, profundizo en el desarrollo backend, la arquitectura de software y la ciberseguridad, con especial interés en el análisis de vulnerabilidades, la seguridad de aplicaciones y el Offensive Thinking. Busco comprender cómo se construyen, funcionan y pueden comprometerse los sistemas para desarrollar productos y sistemas tecnológicos eficientes, mantenibles y seguros, integrando la seguridad desde el diseño sin perder de vista su calidad, funcionalidad y valor para quienes los utilizan.
+Mi formación en negocios y tecnología complementa mi enfoque en ingeniería de software. Actualmente, profundizo en desarrollo backend, arquitectura y ciberseguridad, con interés en el análisis de vulnerabilidades y Offensive Thinking, buscando construir productos eficientes, mantenibles y seguros, integrando la seguridad desde el diseño y sin perder de vista su calidad y valor para el usuario.
 
 
 ## 🛠️ Tech Stack
@@ -33,7 +33,7 @@ Mi formación en negocios y tecnología complementa mi interés por la ingenier�
 - Análisis de vulnerabilidades, pentesting y pensamiento ofensivo.
 - Desarrollo de APIs seguras, arquitectura backend y principios SOLID.
 - Calidad de software, evaluación de riesgos y protección de productos tecnológicos.
-- Derecho informático, protección de datos, propiedad intelectual y aspectos legales y regulatorios asociados.
+- Derecho informático/penal, protección de datos, propiedad intelectual y aspectos legales y regulatorios asociados.
 - Linux y Machine Learning (ML).
 
 
