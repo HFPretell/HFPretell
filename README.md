@@ -26,6 +26,11 @@ Mi formación en negocios y tecnología complementa mi enfoque en ingeniería de
   <img src="https://nmap.org/images/nmap-logo-256x256.png" height="48" alt="Nmap" />
 </p>
 
+### Herramientas de IA
+
+[![Google Colab](https://skillicons.dev/icons?i=googlecolab)](https://colab.research.google.com/)
+[![OpenCode](https://skillicons.dev/icons?i=opencode)](https://opencode.ai/)
+
 🔐 Intereses
 
 - Análisis de procesos organizacionales, necesidades del negocio y levantamiento de requerimientos..
