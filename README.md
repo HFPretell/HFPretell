@@ -16,20 +16,42 @@ Mi formación en negocios y tecnología complementa mi enfoque en ingeniería de
 
 ### Bases de Datos
 ![My Skills](https://skillicons.dev/icons?i=mysql)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+<img
+  src="https://icons.iconarchive.com/icons/simpleicons-team/simple/128/microsoft-sqlserver-icon.png"
+  height="48"
+  alt="Microsoft SQL Server"
+  style="background-color: white; padding: 4px; border-radius: 6px;"
+/>
 
 ### Herramientas
 ![My Skills](https://skillicons.dev/icons?i=git,github,docker,kali,postman,vscode,idea,eclipse,visualstudio)
+
 <p align="left">
   <img src="https://cdn.simpleicons.org/vmware" height="48" alt="VMware" />
   <img src="https://cdn.simpleicons.org/wireshark" height="48" alt="Wireshark" />
   <img src="https://nmap.org/images/nmap-logo-256x256.png" height="48" alt="Nmap" />
+  <img src="https://www.autopsy.com/wp-content/uploads/sites/8/2016/01/AutopsyDogLogo.png"
+       height="48"
+       alt="Autopsy Digital Forensics" />
+  <img src="https://cdn.simpleicons.org/githubactions/2088FF"
+       height="48"
+       alt="GitHub Actions" />
 </p>
 
-### Herramientas de IA
 
-[![Google Colab](https://skillicons.dev/icons?i=googlecolab)](https://colab.research.google.com/)
-[![OpenCode](https://skillicons.dev/icons?i=opencode)](https://opencode.ai/)
+### Herramientas de IA / DSc
+
+<p align="left">
+  <a href="https://colab.research.google.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" width="45" height="45"/>
+  </a>
+  <a href="https://opencode.ai/" target="_blank">
+    <img src="https://opencode.ai/favicon.ico" alt="OpenCode" width="45" height="45"/>
+  </a>
+  <a href="https://claude.com/product/claude-code" target="_blank">
+    <img src="https://cdn.simpleicons.org/claudecode/D97757" alt="Claude Code" width="45" height="45"/>
+  </a>
+</p>
 
 🔐 Intereses
 
