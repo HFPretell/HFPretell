@@ -1,6 +1,6 @@
 👨‍💻 Hola, soy Hiroo.
 
-Backend Developer | Pentesting | FDE in Training
+Backend Developer | Pentesting | FDE in Training | ML/AI
 
 *«Ninguna inteligencia artificial es omnisciente, ningún código es invulnerable y ninguna arquitectura puede anticipar todos los caminos del ingenio humano».*
 
